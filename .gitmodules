@@ -1,0 +1,3 @@
+[submodule "upstream/Open_Duck_Playground"]
+	path = upstream/Open_Duck_Playground
+	url = https://github.com/apirrone/Open_Duck_Playground.git
